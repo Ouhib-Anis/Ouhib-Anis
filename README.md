@@ -103,7 +103,6 @@ My experience covers the entire software development lifecycle, from business re
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ouhib-Anis&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ouhib-Anis&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
